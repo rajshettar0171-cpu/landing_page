@@ -16,7 +16,7 @@ export default function Home() {
   const faqs = [
     { q: "How does the process work?", a: "Simple. 1) Fill the form with your project details, 2) We build it with expert review, 3) You download and submit. 5-7 days standard total." },
     { q: "How much does it cost?", a: "Academic Reports: ₹2,399. Technical Project: from ₹3,499. The Ultimate: from ₹5,499. Priority add-ons available for faster delivery." },
-    { q: "Is the work plagiarism-free?", a: "100% Yes. All work is built from scratch specifically for you. We use Turnitin/Copyscape to verify. Money-back guarantee if plagiarized." },
+    { q: "Is the work plagiarism-free?", a: "100% Yes. All work is built from scratch specifically for you. We use Turnitin/Copyscape to verify. One free rectification window guaranteed." },
     { q: "What if I'm not satisfied?", a: "One dedicated rectification window is provided post-handover to ensure full expectations are met. Subsequent updates are billed separately." },
     { q: "Can I communicate with the team?", a: "Yes! Use our contact form to get connected. Direct communication during your project window." },
     { q: "What if I need it urgently?", a: "Express Delivery (2-3 days) is +25%. Urgent Delivery (24 hours) is +50%–100% upcharge. Subject to slot availability." },
@@ -57,7 +57,7 @@ export default function Home() {
                   Claim My Slot &rarr;
                 </Link>
                 <div className="flex items-center text-xs sm:text-sm text-slate-500 font-medium whitespace-nowrap overflow-x-auto">
-                  ✓ 500+ students served &nbsp;|&nbsp; ⭐ 4.9/5 rating &nbsp;|&nbsp; 98% on-time delivery &nbsp;|&nbsp; ₹0 if not satisfied
+                  ✓ 500+ students served &nbsp;|&nbsp; ⭐ 4.9/5 rating &nbsp;|&nbsp; 98% on-time delivery
                 </div>
               </div>
             </div>
@@ -79,7 +79,7 @@ export default function Home() {
 
         {/* SECTION 1.1: STATS STRIP (MOVED FROM WHY CHOOSE) */}
         <section className="bg-slate-900 py-10 px-4">
-          <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
+          <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
             <div className="text-center">
               <div className="text-3xl md:text-4xl font-black text-white mb-1">500+</div>
               <div className="text-slate-400 text-xs font-bold uppercase tracking-wider">Students Served</div>
@@ -91,10 +91,6 @@ export default function Home() {
             <div className="text-center">
               <div className="text-3xl md:text-4xl font-black text-white mb-1">98%</div>
               <div className="text-slate-400 text-xs font-bold uppercase tracking-wider">On-Time</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-black text-white mb-1">₹0</div>
-              <div className="text-slate-400 text-xs font-bold uppercase tracking-wider">If Not Satisfied</div>
             </div>
             <div className="text-center">
               <div className="text-3xl md:text-4xl font-black text-white mb-1">24/7</div>
@@ -185,7 +181,7 @@ export default function Home() {
               </div>
 
               {/* Service 2 - ENHANCED */}
-              <div className="bg-slate-900 p-6 rounded-card border-none shadow-2xl flex flex-col relative overflow-hidden scale-105 z-10" style={{ boxShadow: '0 0 0 2px #6366f1, 0 0 24px rgba(99,102,241,0.3)' }}>
+              <div className="bg-slate-900 p-6 rounded-card border-none shadow-2xl flex flex-col relative md:-translate-y-4 z-10" style={{ boxShadow: '0 0 0 2px #6366f1, 0 0 24px rgba(99,102,241,0.3)' }}>
                 <div className="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-indigo-500 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider z-20 shadow-lg">
                   327 orders this month
                 </div>
