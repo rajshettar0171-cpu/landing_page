@@ -367,39 +367,58 @@ export default function Home() {
         </section>
 
         {/* SECTION 6: FAQ */}
-        <section id="faq" className="py-24 px-4 bg-slate-50">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-16">
+        <section id="faq" className="py-24 px-4 bg-white relative overflow-hidden">
+          {/* Decorative background elements */}
+          <div className="absolute top-0 left-0 w-full h-full opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#000 1px, transparent 1px)', backgroundSize: '24px 24px' }}></div>
+          
+          <div className="max-w-4xl mx-auto relative z-10">
+            <div className="text-center mb-16 reveal">
               <h2 className="text-3xl md:text-4xl font-black font-heading text-slate-900 mb-4">Frequently Asked Questions</h2>
-              <p className="text-lg text-slate-600">Got questions? We've got answers.</p>
+              <div className="w-16 h-1 bg-primary mx-auto mb-6 rounded-full"></div>
+              <p className="text-lg text-slate-600">Got questions? We've got answers. If you can't find what you're looking for, <a href="#contact" className="text-primary font-bold hover:underline">reach out directly.</a></p>
             </div>
 
-            <div className="space-y-4">
+            <div className="space-y-4 reveal">
               {faqs.map((faq, index) => (
                 <div 
                   key={index} 
-                  className={`border border-slate-200 rounded-lg bg-white overflow-hidden transition-all duration-200 ${openFaq === index ? 'shadow-md border-primary/30 ring-1 ring-primary/10' : 'hover:border-slate-300'}`}
+                  className={`border transition-all duration-300 rounded-2xl ${openFaq === index ? 'border-primary/20 bg-primary/[0.02] shadow-sm' : 'border-slate-100 bg-white hover:border-slate-200'}`}
                 >
                   <button 
                     onClick={() => toggleFaq(index)}
-                    className="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-slate-50/50 transition-colors focus:outline-none"
+                    className="w-full px-6 py-5 text-left flex gap-4 items-center focus:outline-none"
                   >
-                    <span className={`font-bold text-[15px] ${openFaq === index ? 'text-primary' : 'text-slate-800'}`}>
+                    <div className={`w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 transition-colors ${openFaq === index ? 'bg-primary text-white' : 'bg-slate-100 text-slate-400'}`}>
+                      <span className="text-xs font-bold font-heading">Q</span>
+                    </div>
+                    <span className={`font-bold flex-1 text-[16px] leading-snug ${openFaq === index ? 'text-slate-900' : 'text-slate-700'}`}>
                       {faq.q}
                     </span>
-                    <span className={`transform transition-transform duration-200 ${openFaq === index ? 'rotate-180 text-primary' : 'text-slate-400'}`}>
-                      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>
+                    <span className={`w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 ${openFaq === index ? 'bg-primary/10 text-primary rotate-180' : 'bg-slate-50 text-slate-300'}`}>
+                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M19 9l-7 7-7-7"></path></svg>
                     </span>
                   </button>
                   <div 
-                    className={`px-6 overflow-hidden transition-all duration-300 ease-in-out ${openFaq === index ? 'max-h-40 pb-5 opacity-100' : 'max-h-0 opacity-0'}`}
+                    className={`px-18 overflow-hidden transition-all duration-300 ease-in-out ${openFaq === index ? 'max-h-60 pb-6 opacity-100' : 'max-h-0 opacity-0'}`}
                   >
-                    <p className="text-slate-600 text-[14px] leading-relaxed border-t border-slate-100 pt-3">
-                      {faq.a}
-                    </p>
+                    <div className="pl-12 pr-6">
+                      <p className="text-slate-600 text-[15px] leading-relaxed border-l-2 border-primary/20 pl-4">
+                        {faq.a}
+                      </p>
+                    </div>
                   </div>
                 </div>
               ))}
+            </div>
+
+            <div className="mt-12 p-8 bg-slate-900 rounded-3xl text-center reveal overflow-hidden relative group">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-primary blur-[60px] opacity-10 -translate-y-1/2 translate-x-1/2"></div>
+                <h4 className="text-white font-bold text-lg mb-2 relative z-10">Still have more specific questions?</h4>
+                <p className="text-slate-400 text-sm mb-6 relative z-10">Our experts usually reply to project queries within 15–30 minutes.</p>
+                <div className="flex flex-wrap justify-center gap-4 relative z-10">
+                    <a href="https://wa.me/919876543210" className="px-6 py-2.5 bg-white text-slate-900 font-bold rounded-full text-sm hover:bg-slate-50 transition-colors">Chat on WhatsApp</a>
+                    <a href="#contact" className="px-6 py-2.5 bg-white/10 text-white font-bold rounded-full border border-white/10 text-sm hover:bg-white/20 transition-colors">Use Contact Form</a>
+                </div>
             </div>
           </div>
         </section>
