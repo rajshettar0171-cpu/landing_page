@@ -34,7 +34,7 @@ export default function Navigation() {
                         href="#contact"
                         className="text-sm font-bold bg-primary text-white px-6 py-[10px] h-[40px] flex items-center rounded-button hover:bg-primary-dark transition-all transform hover:-translate-y-0.5 shadow-sm"
                     >
-                        Get a Quote
+                        Get Help Now
                     </Link>
                 </div>
 
@@ -75,7 +75,7 @@ export default function Navigation() {
                                 onClick={() => setMobileMenuOpen(false)}
                                 className="w-full bg-primary text-white text-center py-3 rounded-button font-bold shadow-md"
                             >
-                                Get a Quote
+                                Get Help Now
                             </Link>
                         </div>
                     </div>
