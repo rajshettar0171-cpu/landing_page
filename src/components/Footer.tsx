@@ -14,7 +14,7 @@ export default function Footer() {
                             Write Better. Build Better. Submit Smarter.
                         </p>
                         <p className="text-sm text-slate-400 mb-6 leading-relaxed">
-                            Expert AI/ML project help for students.
+                            Expert project help — code, reports, research for students.
                         </p>
                         <div className="flex gap-4">
                             {/* Social Icons Placeholder */}
@@ -31,7 +31,7 @@ export default function Footer() {
                         <ul className="space-y-3 text-sm text-slate-400">
                             <li><Link href="#services" className="hover:text-primary transition-colors">Project Report</Link></li>
                             <li><Link href="#services" className="hover:text-primary transition-colors">Research Paper</Link></li>
-                            <li><Link href="#services" className="hover:text-primary transition-colors">AI/ML Project</Link></li>
+                            <li><Link href="#services" className="hover:text-primary transition-colors">Technical Project</Link></li>
                             <li><Link href="#services" className="hover:text-primary transition-colors">Combo Package</Link></li>
                             <li className="pt-2"><Link href="#services" className="text-primary font-medium hover:underline">View Pricing</Link></li>
                         </ul>

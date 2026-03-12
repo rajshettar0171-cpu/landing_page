@@ -15,7 +15,7 @@ const fontSans = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "PROJEXO | Elite AI/ML Consulting",
+  title: "PROJEXO | Expert Project Help for Students",
   description: "Enterprise grade AI/ML project consulting and solutions. Innovative, robust, and scalable solutions for modern businesses.",
   keywords: ["AI", "ML", "consulting", "software engineering", "generative AI"],
 };
